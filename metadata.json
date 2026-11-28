@@ -1,0 +1,6 @@
+{
+  "name": "Digital Sachivalayam Service Portal",
+  "description": "A modern, professional e-governance service portal for citizens to easily access schemes, apply online, pay fees, and track application status securely.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
